@@ -4,16 +4,6 @@
 
 ---
 
-## Team Members
-
-| Name | SAP ID | Role |
-|---|---|---|
-| Anum Shahzad | 0874 | Full-Stack / Frontend Lead |
-| Hamza Noor | 0906 | Backend / Database Lead |
-| Saba Parveen | 0871 | AI Integration / DevOps |
-
----
-
 ## What is MedSim?
 
 MedSim is an AI-powered medical simulation desktop Java application for medical students. It enables students to conduct realistic virtual patient consultations across 10 medical departments before entering real clinical environments.
