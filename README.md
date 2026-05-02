@@ -181,6 +181,7 @@ MedSim/
 
 ---
 
-##Developed By
-Anum Shahzad
+## **Developed By**
+
+**Anum Shahzad**  
 2nd Semester OOP in Java Project
