@@ -37,45 +37,68 @@ Students interact with AI-driven virtual patients, perform physical examinations
 
 ---
 
-## Setup Instructions
+ ## Setup Instructions
 
-### 1. Database Setup
+### Clone Repository
 
-Run the schema file once to create all tables:
-
-```bash
-mysql -u root -p < database/schema.sql
 ```
+git clone  https://github.com/Anum-shahzad/MedSim.git
+cd MedSim
 ```
 
+---
 
-### 2. Run Backend
+### Backend Setup
 
-```bash
-mvn clean compile
-mvn exec:java -Dexec.mainClass="com.medsim.Main"
+```
+cd backend
+mvn clean install
+mvn exec:java
 ```
 
-Backend runs at: `http://localhost:8080`
+---
 
-### 3. Run Frontend (Browser)
+### Frontend Setup
 
-```bash
+```
 cd frontend
 npm install
 npm run dev
 ```
 
-Frontend runs at: `http://localhost:5173`
+---
 
-### 4. Run as Desktop App (Electron)
+## Configuration
 
-```bash
-cd frontend
-npm run electron:dev
+Create a configuration file at:
+
+```
+backend/src/main/resources/config.properties
 ```
 
+Example:
+
+```
+API_KEY=your_api_key_here
+BASE_URL=https://api.example.com
+```
+
+This file should not be uploaded to GitHub.
+
 ---
+
+## Environment Notes
+
+* Do not commit sensitive files such as:
+
+  * config.properties
+  * .env files
+  * build folders (target, node_modules)
+
+* Add these to your .gitignore file.
+
+---
+
 
 ## Project Structure
 
