@@ -169,21 +169,7 @@ MedSim/
 
 ---
 
-## Development Progress
-
-| Stage | Description | Status |
-|---|---|---|
-| 1 | Project skeleton, MySQL schema, DatabaseHandler, DAOs | ✅ Complete |
-| 2 | OOP model hierarchy (Patient abstract class + subtypes) | ✅ Complete |
-| 3 | AI & Voice service layer (Groq API + Web Speech API) | ✅ Complete |
-| 4 | Javalin REST API endpoints | ✅ Complete |
-| 5 | React + Electron frontend | ✅ Complete |
-| 6 | PDF export + security hardening | ✅ Complete |
-| 7 | 2D animated SVG character integration | ✅ Complete |
-| 8 | Final polish and presentation prep | ✅ Complete |
-
----
-
+ 
 ## Security Notes
 
 - Passwords hashed with BCrypt — never stored in plaintext
@@ -195,6 +181,6 @@ MedSim/
 
 ---
 
-## Current Status
-
-application is fully functional and working perfectly. 
+##Developed By
+Anum Shahzad
+2nd Semester OOP in Java Project
